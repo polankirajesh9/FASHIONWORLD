@@ -1,0 +1,6 @@
+{
+  "name": "MY FASHION WORLD",
+  "description": "Discover Your Style. Define Your World. Luxury fashion e-commerce storefront and operations console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
